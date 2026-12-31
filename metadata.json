@@ -1,0 +1,6 @@
+{
+  "name": "Kfz-Service Wicklein — Schwarzatal",
+  "description": "Interaktives 3D-Motion-Atelier und Werkstatt-Auftritt für Kfz-Service Wicklein (Eddy Wicklein) in 98744 Schwarzatal, OT Oberweißbach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
